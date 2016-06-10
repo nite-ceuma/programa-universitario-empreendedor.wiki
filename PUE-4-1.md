@@ -1,4 +1,3 @@
-#PUE-4-1-1
 A primeira turma do PUE-4 visa testar o conceito e o método - insiparado em aceleradoras - para a formação de times performáticos. Foram 89 inscritos em 24 times abragendo quase todas as esferas de universidade, com 82,02% de alunos da graduação, 2,25% pós-graduação, 7,87% professores, 2,25% ex-alunos e 5,62% de externos. Ainda há pouca diversidade entre os cursos e predominância de homens nos times. A planilha de acompanhamento pode ser encontrada [aqui](http://bit.ly/selecionados-pue-4-1).
 
 ##Semana 1 do PUE-4
