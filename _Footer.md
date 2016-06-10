@@ -1,1 +1,1 @@
-**NITE-CEUMA** - Responsável Éfrem Maranhão Filho [@efremfilho](https://twitter.com/efremfilho)
+**NITE-CEUMA** tem como responsável Éfrem Maranhão Filho [@efremfilho](https://twitter.com/efremfilho)
