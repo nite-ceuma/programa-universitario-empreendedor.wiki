@@ -15,5 +15,5 @@ A primeira turma do PUE-4 visa testar o conceito e o método - insiparado em ace
 * **PUE-4-1-1** - Discutiram sobre o processo de atender a uma licitação pública, definiram uma etapa para automatizar que resolve a dor real de uma empresa que trabalha com isso e comoeçaram a desenvolver o MVP usando o Google Sheets, Google Document e Google App Script. 
 * **PUE-4-1-8** - Definiu o problema, já validado por ser um problema corriqueiro, que gostaria de solucionar - Problema de superlotação do transporte público - e estudando meios de solucionar esse problema (entrevistas).
 * **PUE-4-1-9** - Ainda em busca do problema, mas já sabendo a área que é DIY para produtos sustentáveis. Houve atraso por conta das provas.
-* *PUE-4-1-16* - Definiram que querem resolver problemas na área de logística de petróleo e gás e definiram até dia 17/06 para essa decidirem.
-* *PUE-4-1-17* - Iniciou antes do programa e dois membros desistiram de participar, escolheram uma problemática e desenvolvem um MVP para testar se o problema existe - dificuldade no agendamento de exames. Estão atrasados na entrega.
+* **PUE-4-1-16** - Definiram que querem resolver problemas na área de logística de petróleo e gás e definiram até dia 17/06 para essa decidirem.
+* **PUE-4-1-17** - Iniciou antes do programa e dois membros desistiram de participar, escolheram uma problemática e desenvolvem um MVP para testar se o problema existe - dificuldade no agendamento de exames. Estão atrasados na entrega.
