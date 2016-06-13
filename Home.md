@@ -11,3 +11,6 @@ Não esquece de entrar na nossa [comunidade](http://bit.ly/comunidade-uni-emp) e
 ##Links de interesse para educação empreendedora
 * [Dicussão em maio de 2016 sobre empreender na universidade | Endeavor](https://www.youtube.com/watch?v=FdwURbb8q1o&list=PLNqvSDwXnyNzMef-CNB4fdlSY9rEdHMFD&index=1)
 * [Pesquisa sobre empreendedorismo nas universidades | Endeavor](https://endeavor.org.br/empreendedorismo-nas-universidades-2014/)
+
+##Oportunidades em São Luís
+* [Incentivos Fiscais em São Luís](http://bit.ly/incentivos-fiscais-SLZ) - Cedido pela [SEPLAN](http://www.seplan.ma.gov.br/)
