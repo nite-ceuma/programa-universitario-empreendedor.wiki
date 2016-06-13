@@ -1,9 +1,10 @@
 ## SYLLABUS
 ### Semana 1 - Modelos de empresas digitais, o ecossistema, produto digital
 * [Empresas digitais, Startups e seus modelos](https://youtu.be/ukNiLp1plcI)
+* [Ecossistema de empresas digitais e startups](https://youtu.be/k0d8wS5ilHk)
 * [Como colocar minha ideia no papel? - 21212 Academy](http://academy.21212.com/course/como-colocar-minha-ideia-no-papel/?course_type=content&course_page=1)
 * [Qual é o problema e de quem é o problema? - 21212 Academy](http://academy.21212.com/course/qual-e-o-problema-e-de-quem-e-o-problema/?course_type=content&course_page=1)
-* [Como contruir a primeira versão do meu produto?](http://academy.21212.com/course/como-construir-a-primeira-versao-do-meu-produto/?course_type=content&course_page=1)
+* [Como contruir a primeira versão do meu produto? - 21212 Academy](http://academy.21212.com/course/como-construir-a-primeira-versao-do-meu-produto/?course_type=content&course_page=1)
 ### Semana 2 -­ Métodos Agéis e Organizando o seu time
 
 ### Semana 3 - Design gráfico e Experiência do usuário (UX)
