@@ -1,4 +1,5 @@
 ## SYLLABUS
+Todo o material de estudo passado para os times do PUE-4. Este material é atualizado constantemente. Atualmente, é realizado [PUE-4-1](https://github.com/nite-ceuma/pue/wiki/PUE-4-1)
 ### Semana 1 - Modelos de empresas digitais, o ecossistema, produto digital
 * [Empresas digitais, Startups e seus modelos](https://youtu.be/ukNiLp1plcI)
 * [Ecossistema de empresas digitais e startups](https://youtu.be/k0d8wS5ilHk)
