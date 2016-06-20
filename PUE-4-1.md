@@ -1,5 +1,15 @@
 A primeira turma do PUE-4 visa testar o conceito e o método - insiparado em aceleradoras - para a formação de times performáticos. Foram 89 inscritos em 24 times abragendo quase todas as esferas de universidade, com 82,02% de alunos da graduação, 2,25% pós-graduação, 7,87% professores, 2,25% ex-alunos e 5,62% de externos. Ainda há pouca diversidade entre os cursos e predominância de homens nos times. A planilha de acompanhamento pode ser encontrada [aqui](http://bit.ly/selecionados-pue-4-1).
 
+##Semana 2
+###Erros -> melhorias
+* Proibição de convidar pessoas para a Comunidade Uni-Emp -> Fazer reenvio dos convites e questionar a entrada ou não na comunidade
+* Má sincronização com o autor dos conteúdos da semana 2 -> Gravar com duas semanas de antecedência 
+###Status
+* Apenas três times continuam no programa. A alta taxa de mortalidade no projeto era esperada, porém o período de provas finais e as férias atrapalharam. Reavaliar o interesse dos times e o _timing_ do programa.
+* **PUE-4-1-1** - Continuam desenvolvendo o MVP usando o Google Sheets, Google Document e Google App Script. Participaram de treinamento em desenvolvimento e javascript e na organização de times ágeis.
+* **PUE-4-1-8** - Entrevistaram o gerente de uma das maiores linhas de ônibus da região que aceitou elaborar alguns testes, faltando determinar os tipos de testes.
+* **PUE-4-1-16** - Realizaram a ideação da área de logística de petróleo e gás e decidiram que querem trabalhar com simulações para a área.
+
 ##Semana 1
 
 ###Erros -> melhorias
