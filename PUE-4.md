@@ -9,6 +9,11 @@ Todo o material de estudo passado para os times do PUE-4. Este material é atual
 
 ### Semana 2 -­ Métodos Agéis e Organizando o seu time
 
+* [Introdução a times ágeis](https://www.youtube.com/watch?v=8cUfyoOLzec)
+* [Visão de produto em times ágeis](https://www.youtube.com/watch?v=3O23hdeuHHw)
+
 ### Semana 3 - Design gráfico e Experiência do usuário (UX)
+
+* [Introdução ao Design Gráfico](https://www.youtube.com/watch?v=_ZDBNDn-Vj8)
 
 ### Semana 4 - Marketing digital (Growth e Canais) e _Pitch_, formas de investimento
